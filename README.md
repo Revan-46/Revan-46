@@ -1,13 +1,13 @@
 # 👋 Hey there! I'm Revanth
 
-💻 **Full Stack Developer | JavaScript Enthusiast | React Lover**
+💻 **Full Stack Developer | Java Enthusiast | DSA Explorer**
 
 ---
 
 ### 🌟 About Me  
 - 🔭 Currently working on **Full Stack Projects**  
-- 🌱 Learning **JavaScript** and **MySQL Database**  
-- 💬 Ask me about **React.js Projects**  
+- 🌱 Learning **Data Structures & Algorithms in Java, Python, and SQL**  
+- 💬 Ask me about **React.js Projects** and **problem-solving approaches**  
 - 🤝 Always open to collaboration and brainstorming creative ideas  
 - ⚡ Fun fact: *Random ideology plays the best part!*  
 
@@ -31,10 +31,12 @@
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)  
 
 **Backend & Cloud:**  
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) 
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=flat&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)  
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)
 
 **Deployment & Tools:**  
 ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) 
@@ -51,10 +53,10 @@
 ![](https://github-readme-streak-stats.herokuapp.com/?user=revanth&theme=tokyonight&hide_border=false)  
 
 ### 💻 Most Used Languages  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=revanth&theme=tokyonight&hide_border=false&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages%20(According%20to%20Revanth)&hide=python,java,c,c%2B%2B)  
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=revanth&theme=tokyonight&hide_border=false&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages%20(According%20to%20Revanth)&hide=javascript,html,css&include_repo=revanth-java,python-dsa-projects,sql-database)  
 
 **Tech Highlights:**  
-🟨 JavaScript • ⚛️ React • 🎨 HTML/CSS • 🌿 TailwindCSS • 🐬 MySQL • 🐘 Postgres • ☁️ AWS • ⚡ Vite  
+☕ Java • 🐍 Python • 🐬 MySQL • 🐘 Postgres • ⚛️ React • 🌿 TailwindCSS • ☁️ AWS • ⚡ DSA Problem Solving  
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=revanth&theme=tokyonight&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)  
 ![](https://github-readme-activity-graph.vercel.app/graph?username=revanth&theme=tokyo-night)
