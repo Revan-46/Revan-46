@@ -47,19 +47,22 @@
 
 ---
 
+### 💼 Experience  
+
+**Software Engineer Intern – KodNest Technologies**  
+📅 *June 2025 – Nov 2025*  
+
+- Developed and maintained full-stack web applications using **Java**, **Spring Boot**, **SQL**, **HTML**, **CSS**, and **JavaScript**.  
+- Designed relational database schemas with **primary and foreign key constraints** to ensure data integrity.  
+- Implemented **SQL queries, joins, and CTEs** to generate reports such as sales summaries and department salary calculations.  
+- Gained hands-on experience with **debugging**, **testing**, and **deploying** applications.  
+
+---
+
 ### 📊 Revanth's GitHub Stats  
 
 ![](https://github-readme-stats.vercel.app/api?username=revanth&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true&hide_border=false)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=revanth&theme=tokyonight&hide_border=false)  
-
-### 💻 Most Used Languages  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=revanth&theme=tokyonight&hide_border=false&layout=compact&langs_count=6&custom_title=Most%20Used%20Languages%20(According%20to%20Revanth)&hide=javascript,html,css&include_repo=revanth-java,python-dsa-projects,sql-database)  
-
-**Tech Highlights:**  
-☕ Java • 🐍 Python • 🐬 MySQL • 🐘 Postgres • ⚛️ React • 🌿 TailwindCSS • ☁️ AWS • ⚡ DSA Problem Solving  
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=revanth&theme=tokyonight&margin-w=8)](https://github.com/ryo-ma/github-profile-trophy)  
-![](https://github-readme-activity-graph.vercel.app/graph?username=revanth&theme=tokyo-night)
 
 ---
 
