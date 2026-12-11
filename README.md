@@ -1,11 +1,11 @@
 # 👋 Hey there! I'm Revanth
 
-💻 **Full Stack Developer | Java Enthusiast | DSA Explorer**
+💻 **Software Developer & Tester | Selenium | Java Enthusiast | API Testing**
 
 ---
 
 ### 🌟 About Me  
-- 🔭 Currently working on **Full Stack Projects**  
+- 🔭 Currently working on **Full Stack & Testing Projects**  
 - 🌱 Learning **Data Structures & Algorithms in Java, Python, and SQL**  
 - 💬 Ask me about **React.js Projects** and **problem-solving approaches**  
 - 🤝 Always open to collaboration and brainstorming creative ideas  
